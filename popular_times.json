@@ -72,5 +72,79 @@
     "walk_places_count": 0,
     "car_places_count": 0,
     "heatmap_points": []
+  },
+  "PERETYN": {
+    "population_walk": 769,
+    "population_car": 4376,
+    "population_heatmap": [
+      {
+        "lat": 49.88405,
+        "lon": 24.08801,
+        "pop": 2485,
+        "in_walk": false
+      },
+      {
+        "lat": 49.88701,
+        "lon": 24.0758,
+        "pop": 1116,
+        "in_walk": false
+      },
+      {
+        "lat": 49.89184,
+        "lon": 24.08612,
+        "pop": 769,
+        "in_walk": true
+      },
+      {
+        "lat": 49.8948,
+        "lon": 24.07391,
+        "pop": 6,
+        "in_walk": false
+      }
+    ],
+    "peak": 0,
+    "morning": 0,
+    "evening": 0,
+    "weekend": 0,
+    "walk_places_count": 0,
+    "car_places_count": 0,
+    "heatmap_points": []
+  },
+  "TREPIL": {
+    "population_walk": 935,
+    "population_car": 1151,
+    "population_heatmap": [
+      {
+        "lat": 50.15696,
+        "lon": 30.75681,
+        "pop": 2,
+        "in_walk": false
+      },
+      {
+        "lat": 50.16058,
+        "lon": 30.745,
+        "pop": 116,
+        "in_walk": false
+      },
+      {
+        "lat": 50.14915,
+        "lon": 30.75797,
+        "pop": 98,
+        "in_walk": false
+      },
+      {
+        "lat": 50.15277,
+        "lon": 30.74616,
+        "pop": 935,
+        "in_walk": true
+      }
+    ],
+    "peak": 0,
+    "morning": 0,
+    "evening": 0,
+    "weekend": 0,
+    "walk_places_count": 0,
+    "car_places_count": 0,
+    "heatmap_points": []
   }
 }
